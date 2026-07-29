@@ -132,7 +132,7 @@ static class ItemCurseChecker
     {
         if (item.Contains("Potion"))
         {
-            return true;
+            return false;
         }
 
         if (item.Contains("Dark") || item.Contains("Cursed"))
